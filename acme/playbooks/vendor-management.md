@@ -14,3 +14,6 @@
 - Schedule quarterly business reviews.
 - Track performance metrics and SLAs.
 - Maintain a log of issues and resolutions.
+
+Adding changes to emma's version of this document.
+Call me to update any vendor information.
